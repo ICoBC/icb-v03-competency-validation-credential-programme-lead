@@ -1,0 +1,31 @@
+{
+  "course_id": "ICB-V03",
+  "repository": "icb-v03-competency-validation-credential-programme-lead",
+  "repository_url": "https://github.com/ICoBC/icb-v03-competency-validation-credential-programme-lead",
+  "title": "Competency Validation: Credential Programme Lead",
+  "subtitle": "Proof that you lead a credential programme to standard.",
+  "version": "1.0.0",
+  "series": "Validation",
+  "skill": "Credential strategy and value",
+  "level": "4",
+  "level_name": "Assure",
+  "stage": "C",
+  "stage_name": "Competency",
+  "alignment_code": "ICSF-STRV-L4-C",
+  "badge_name": "Competency Validation: Credential Programme Lead (Competency, L4)",
+  "hours": "18",
+  "language": "en-GB",
+  "licence": "CC BY 4.0",
+  "licensor": "International Council on Badges and Credentials e.V.",
+  "web": "https://academy.icobc.net/courses/icb-v03/",
+  "parts": [
+    "About this course",
+    "Portfolio guidance",
+    "Selecting evidence",
+    "Preparing for the professional discussion",
+    "Assessment and badge",
+    "Sources and further reading"
+  ],
+  "final_questions": 9,
+  "practice_questions": 9
+}
