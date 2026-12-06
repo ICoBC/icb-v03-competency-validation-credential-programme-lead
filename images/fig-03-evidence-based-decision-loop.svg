@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Evidence-based decision loop</title>
+  <desc>Five labelled boxes are arranged in a loop with arrows between them. 1 Question, 2 Evidence, 3 Options, 4 Decision and reason, 5 Follow-up. An arrow leads from Follow-up back to Question. A navy centre label reads Decision log entry. The Evidence box is cyan, the Decision box is orange, and the other boxes are light grey with navy outlines.</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#02375B"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="140" y="81" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">1 Question</text>
+  <rect x="300" y="40" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="81" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">2 Evidence</text>
+  <rect x="560" y="40" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="660" y="81" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">3 Options</text>
+  <rect x="560" y="300" width="200" height="80" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="660" y="332" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">4 Decision</text>
+  <text x="660" y="354" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">and reason</text>
+  <rect x="40" y="300" width="200" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="140" y="346" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">5 Follow-up</text>
+  <rect x="300" y="190" width="200" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="231" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Decision log entry</text>
+  <line x1="240" y1="75" x2="296" y2="75" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="500" y1="75" x2="556" y2="75" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="660" y1="110" x2="660" y2="296" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="560" y1="340" x2="244" y2="340" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="140" y1="300" x2="140" y2="114" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

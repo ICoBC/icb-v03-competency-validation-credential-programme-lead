@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  Candidate guide for the work-based validation that proves you lead a credential programme to standard, with portfolio, sponsor attestation and professional discussion.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -99,35 +100,7 @@ Business case material belongs in the purpose section. The business case shows t
 
 Use the six-part structure shown in the graphic. Keep the portfolio to about 20 to 30 pages in total, plus annexes. Quality matters more than volume.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Programme portfolio structure</title>
-  <desc>A navy box labelled Programme portfolio sits at the top. Below it are six labelled boxes in two rows: 1 Purpose and context, 2 Business case, 3 Governance, 4 Engagement of stakeholders, 5 Results and evidence, 6 Decisions and learning. An orange box on the right is labelled Annexes: raw evidence. A lime box is labelled Sponsor attestation.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="250" y="20" width="300" height="60" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="56" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">Programme portfolio</text>
-  <line x1="400" y1="80" x2="400" y2="110" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="130" y1="110" x2="670" y2="110" stroke="#D8E2E9" stroke-width="2"/>
-  <rect x="30" y="130" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="130" y="160" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">1 Purpose and</text>
-  <text x="130" y="182" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">context</text>
-  <rect x="300" y="130" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="171" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">2 Business case</text>
-  <rect x="570" y="130" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="670" y="171" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">3 Governance</text>
-  <rect x="30" y="230" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="130" y="260" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">4 Engagement of</text>
-  <text x="130" y="282" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">stakeholders</text>
-  <rect x="300" y="230" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="260" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">5 Results and</text>
-  <text x="400" y="282" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">evidence</text>
-  <rect x="570" y="230" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="670" y="260" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">6 Decisions and</text>
-  <text x="670" y="282" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">learning</text>
-  <rect x="150" y="350" width="240" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="270" y="385" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">Sponsor attestation</text>
-  <rect x="430" y="350" width="240" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="550" y="385" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">Annexes: raw evidence</text>
-</svg>
+![Programme portfolio structure](images/fig-01-programme-portfolio-structur.svg)
 
 ### What goes in each part
 
@@ -145,8 +118,7 @@ Use the six-part structure shown in the graphic. Keep the portfolio to about 20 
 
 ### Disclosure of AI use
 
-If you used generative AI tools to draft, summarise, analyse or format any portfolio artefact, disclose it. Add a short disclosure note to the portfolio front page and mark the affected artefacts. State the tool type, the task, what you checked and what you changed. Assessors will ask about AI use in the discussion. Disclosure is not penalised. Undisclosed use that comes to light later can lead to the badge being withdrawn. <!-- VERIFY: confirm the current ICoBC badge withdrawal policy wording before publishing. -->
-
+If you used generative AI tools to draft, summarise, analyse or format any portfolio artefact, disclose it. Add a short disclosure note to the portfolio front page and mark the affected artefacts. State the tool type, the task, what you checked and what you changed. Assessors will ask about AI use in the discussion. Disclosure is not penalised. Undisclosed use that comes to light later can lead to the badge being withdrawn.
 ### Evidence from live work
 
 Prefer evidence that already exists because the programme runs: steering group minutes, dashboards, issuing logs, approved policies, survey results, budget papers, emails that show decisions. Evidence created only for the assessment carries less weight. Anonymise personal data. Check with your organisation before sharing confidential material, and redact where needed.
@@ -228,26 +200,7 @@ Aim for 12 to 20 pieces of evidence in the annexes, each referred to from the po
 
 **Verifiers** check credentials. They include employers who read a badge, hiring managers, admissions staff, professional body assessors and partner institutions. Evidence shows that verifiers can find, read and trust your credentials, and that you listened to their feedback.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Programme lead and three stakeholder groups</title>
-  <desc>A navy circle in the centre is labelled Programme lead. Three open arcs surround it: a lime arc above, an orange arc to the right and a cyan arc to the lower left. Three boxes carry labels. A lime box at the top reads Sponsors: fund and protect. An orange box on the right reads Champions: adopt in teams. A cyan box at the lower left reads Verifiers: check and trust credentials.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <circle cx="400" cy="225" r="70" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="222" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Programme</text>
-  <text x="400" y="244" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">lead</text>
-  <path d="M 320 140 A 110 110 0 0 1 480 140" fill="none" stroke="#B1CF37" stroke-width="6"/>
-  <path d="M 505 195 A 110 110 0 0 1 505 255" fill="none" stroke="#F78222" stroke-width="6"/>
-  <path d="M 300 290 A 110 110 0 0 1 340 320" fill="none" stroke="#5DCAE7" stroke-width="6"/>
-  <rect x="280" y="20" width="240" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="50" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Sponsors</text>
-  <text x="400" y="72" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">fund and protect</text>
-  <rect x="560" y="190" width="220" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="670" y="220" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Champions</text>
-  <text x="670" y="242" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">adopt in teams</text>
-  <rect x="40" y="340" width="260" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="372" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Verifiers</text>
-  <text x="170" y="394" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">check and trust credentials</text>
-</svg>
+![Programme lead and three stakeholder groups](images/fig-02-programme-lead-and-three-sta.svg)
 
 The colours in the graphic carry the ICoBC meaning, but every shape is also labelled. Sponsors here are shown in lime because many sponsors in associations and policy bodies fit that group. In companies, sponsors are employers, and in education they may be institutional leaders. Use the labels, not the colours, to decide which group a person belongs to.
 
@@ -263,7 +216,7 @@ Avoid evidence that only shows activity without effect. A list of 40 emails sent
 
 ### Skills-based hiring and internal mobility
 
-Skills-based hiring and internal mobility are widely discussed, and practice varies between organisations. Credentials can provide the evidence layer: a way for an employer or a hiring manager to see what a person has shown and how it was checked. If your programme links to skills-based hiring or internal mobility, show how. For instance, show how a hiring manager used badge data in a selection step, and describe the limits. Do not claim wider effects than your data supports. Status as of November 2026; check before publishing.
+Skills-based hiring and internal mobility are widely discussed, and practice varies between organisations. Credentials can provide the evidence layer: a way for an employer or a hiring manager to see what a person has shown and how it was checked. If your programme links to skills-based hiring or internal mobility, show how. For instance, show how a hiring manager used badge data in a selection step, and describe the limits. Do not claim wider effects than your data supports. Status: November 2026.
 
 ### How the sponsor attestation works
 
@@ -273,8 +226,7 @@ The sponsor attestation is a short signed statement from a person with authority
 
 **What it confirms.** The attestation confirms that you lead the programme, since when, the scope of your responsibility, the decisions you took or advised on and the effect they observed. It names two or three specific contributions.
 
-**How to prepare.** You send your sponsor the ICoBC attestation template and a short brief. The sponsor writes the statement in their own words. You may suggest facts to check, but you do not write the attestation for them. The sponsor signs it and sends it to ICoBC assessors directly or through you in a sealed file. <!-- VERIFY: confirm the current ICoBC attestation submission route and template name before publishing. -->
-
+**How to prepare.** You send your sponsor the ICoBC attestation template and a short brief. The sponsor writes the statement in their own words. You may suggest facts to check, but you do not write the attestation for them. The sponsor signs it and sends it to ICoBC assessors directly or through you in a sealed file.
 **What assessors check.** Assessors compare the attestation with your portfolio. They look for consistency, for specific claims, and for a sponsor who knows the programme. A generic letter of praise carries little weight.
 
 **Worked example: Evidence of engaging sponsor, champions and verifiers at a university**
@@ -348,8 +300,6 @@ Typical shape:
 - Decisions on evidence, trade-offs and what you would change: about 20 minutes
 - Close and questions from you: about 5 minutes
 
-<!-- VERIFY: confirm timings and the number of assessors with the ICoBC assessment team before publishing. -->
-
 ### Decisions taken on evidence
 
 Outcome 3 asks you to show decisions that you took on the basis of evidence. A good decision record has five parts:
@@ -362,34 +312,7 @@ Outcome 3 asks you to show decisions that you took on the basis of evidence. A g
 
 Include at least three decisions in your decision log. At least one should be a decision where evidence led you to stop, change or scale back something. Stopping a weak credential is as valuable as launching a new one.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Evidence-based decision loop</title>
-  <desc>Five labelled boxes are arranged in a loop with arrows between them. 1 Question, 2 Evidence, 3 Options, 4 Decision and reason, 5 Follow-up. An arrow leads from Follow-up back to Question. A navy centre label reads Decision log entry. The Evidence box is cyan, the Decision box is orange, and the other boxes are light grey with navy outlines.</desc>
-  <defs>
-    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#02375B"/>
-    </marker>
-  </defs>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="40" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="81" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">1 Question</text>
-  <rect x="300" y="40" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="81" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">2 Evidence</text>
-  <rect x="560" y="40" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="81" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">3 Options</text>
-  <rect x="560" y="300" width="200" height="80" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="332" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">4 Decision</text>
-  <text x="660" y="354" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">and reason</text>
-  <rect x="40" y="300" width="200" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="346" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">5 Follow-up</text>
-  <rect x="300" y="190" width="200" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="231" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Decision log entry</text>
-  <line x1="240" y1="75" x2="296" y2="75" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
-  <line x1="500" y1="75" x2="556" y2="75" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
-  <line x1="660" y1="110" x2="660" y2="296" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
-  <line x1="560" y1="340" x2="244" y2="340" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
-  <line x1="140" y1="300" x2="140" y2="114" stroke="#02375B" stroke-width="2" marker-end="url(#arr)"/>
-</svg>
+![Evidence-based decision loop](images/fig-03-evidence-based-decision-loop.svg)
 
 ### Preparing to talk about your own work
 
@@ -513,8 +436,7 @@ Each criterion is rated **Not yet met**, **Met** or **Met with distinction**.
 
 ### Pass rule
 
-You pass when all seven criteria are rated Met or higher. A rating of Not yet met on any criterion means the overall outcome is Not yet met. You receive written feedback and may resubmit the affected parts and take a further discussion once. <!-- VERIFY: confirm resubmission rules, fees and time limits with the ICoBC assessment team before publishing. -->
-
+You pass when all seven criteria are rated Met or higher. A rating of Not yet met on any criterion means the overall outcome is Not yet met. You receive written feedback and may resubmit the affected parts and take a further discussion once.
 ### Evidence submitted for the badge
 
 - The programme portfolio, with evidence index and annexes
@@ -628,11 +550,6 @@ Assessors compare all three parts of the evidence. An unexplained inconsistency 
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
-- ICoBC, ICoBC Credentialing Skills Framework (ICSF) and the VRITE quality model. Published by the International Council on Badges and Credentials, Berlin. <!-- VERIFY: confirm the current title, version and URL of the ICSF and VRITE documents on icobc.net. -->
-- ICoBC, assessment and attestation templates for work-based validations. <!-- VERIFY: confirm template names and availability. -->
-- European Commission, Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability. Official Journal of the European Union. <!-- VERIFY: confirm the full citation and OJ reference. -->
-- 1EdTech Consortium, Open Badges specification. Standards body for the Open Badges data standard. <!-- VERIFY: confirm the current version number. -->
-- W3C, Verifiable Credentials Data Model. World Wide Web Consortium Recommendation. <!-- VERIFY: confirm the current version and date. -->
-- ISO/IEC 17024, Conformity assessment: General requirements for bodies operating certification of persons. International Organization for Standardization. <!-- VERIFY: confirm the current edition. -->
+- ICoBC, ICoBC Credentialing Skills Framework (ICSF) and the VRITE quality model. Published by the International Council on Badges and Credentials, Berlin.- ICoBC, assessment and attestation templates for work-based validations.- European Commission, Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability. Official Journal of the European Union.- 1EdTech Consortium, Open Badges specification. Standards body for the Open Badges data standard.- W3C, Verifiable Credentials Data Model. World Wide Web Consortium Recommendation.- ISO/IEC 17024, Conformity assessment: General requirements for bodies operating certification of persons. International Organization for Standardization.
